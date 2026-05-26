@@ -13,3 +13,5 @@ build/
 .ruff_cache/
 .coverage
 htmlcov/
+.vscode/
+.DS_Store
