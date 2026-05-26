@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+  <channel>
+    <title>Test Blog</title>
+    <link>https://example.wordpress.com</link>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:author>
+      <wp:author_login>testauthor</wp:author_login>
+      <wp:author_display_name>Test Author</wp:author_display_name>
+    </wp:author>
+
+    <!-- Published post 1: plain HTML -->
+    <item>
+      <title>Hello World</title>
+      <link>https://example.wordpress.com/2017/01/15/hello-world/</link>
+      <pubDate>Sun, 15 Jan 2017 10:30:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <category domain="category" nicename="general"><![CDATA[General]]></category>
+      <category domain="post_tag" nicename="intro"><![CDATA[intro]]></category>
+      <category domain="post_tag" nicename="welcome"><![CDATA[welcome]]></category>
+      <content:encoded><![CDATA[<p>Welcome to my blog. This is the <strong>first post</strong>.</p>
+<p>Here is a <a href="https://example.com">link</a> and an image:</p>
+<img src="https://example.wordpress.com/wp-content/uploads/2017/01/photo.jpg" alt="A photo" />]]></content:encoded>
+      <excerpt:encoded><![CDATA[Welcome to my blog.]]></excerpt:encoded>
+      <wp:post_date>2017-01-15 10:30:00</wp:post_date>
+      <wp:post_date_gmt>2017-01-15 10:30:00</wp:post_date_gmt>
+      <wp:post_name>hello-world</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+    </item>
+
+    <!-- Published post 2: shortcode + image -->
+    <item>
+      <title>My Gallery Post</title>
+      <link>https://example.wordpress.com/2017/02/10/my-gallery-post/</link>
+      <pubDate>Fri, 10 Feb 2017 14:00:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <category domain="category" nicename="photos"><![CDATA[Photos]]></category>
+      <category domain="post_tag" nicename="gallery"><![CDATA[gallery]]></category>
+      <content:encoded><![CDATA[<p>Check out these photos.</p>
+[gallery ids="1,2,3"]
+<img src="https://example.wordpress.com/wp-content/uploads/2017/02/shot1.jpg" alt="Shot 1" />
+<img src="https://example.wordpress.com/wp-content/uploads/2017/02/shot2.jpg" alt="Shot 2" />
+<p>Hope you enjoyed them!</p>]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_date>2017-02-10 14:00:00</wp:post_date>
+      <wp:post_date_gmt>2017-02-10 14:00:00</wp:post_date_gmt>
+      <wp:post_name>my-gallery-post</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+    </item>
+
+    <!-- Published post 3: rich HTML (table, blockquote, code) -->
+    <item>
+      <title>Rich Content Post</title>
+      <link>https://example.wordpress.com/2017/03/05/rich-content-post/</link>
+      <pubDate>Sun, 05 Mar 2017 09:00:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <category domain="category" nicename="tech"><![CDATA[Tech]]></category>
+      <category domain="post_tag" nicename="code"><![CDATA[code]]></category>
+      <content:encoded><![CDATA[<h2>A heading</h2>
+<p>Some text with <em>emphasis</em> and <strong>bold</strong>.</p>
+<blockquote><p>A wise quote.</p></blockquote>
+<pre><code>print("hello world")</code></pre>
+<table><thead><tr><th>Col A</th><th>Col B</th></tr></thead><tbody><tr><td>1</td><td>2</td></tr></tbody></table>
+<a href="https://example.wordpress.com/wp-content/uploads/2017/03/report.pdf">Download PDF</a>]]></content:encoded>
+      <excerpt:encoded><![CDATA[Rich content example.]]></excerpt:encoded>
+      <wp:post_date>2017-03-05 09:00:00</wp:post_date>
+      <wp:post_date_gmt>2017-03-05 09:00:00</wp:post_date_gmt>
+      <wp:post_name>rich-content-post</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+    </item>
+
+    <!-- Draft post -->
+    <item>
+      <title>Unpublished Draft</title>
+      <link>https://example.wordpress.com/?p=10</link>
+      <pubDate>Mon, 20 Mar 2017 12:00:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <content:encoded><![CDATA[<p>This is a draft and should not appear in default output.</p>]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_date>2017-03-20 12:00:00</wp:post_date>
+      <wp:post_date_gmt>2017-03-20 12:00:00</wp:post_date_gmt>
+      <wp:post_name>unpublished-draft</wp:post_name>
+      <wp:status>draft</wp:status>
+      <wp:post_type>post</wp:post_type>
+    </item>
+
+    <!-- Private post -->
+    <item>
+      <title>Private Post</title>
+      <link>https://example.wordpress.com/2017/04/01/private-post/</link>
+      <pubDate>Sat, 01 Apr 2017 08:00:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <content:encoded><![CDATA[<p>This is private and should be excluded by default.</p>]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_date>2017-04-01 08:00:00</wp:post_date>
+      <wp:post_date_gmt>2017-04-01 08:00:00</wp:post_date_gmt>
+      <wp:post_name>private-post</wp:post_name>
+      <wp:status>private</wp:status>
+      <wp:post_type>post</wp:post_type>
+    </item>
+
+    <!-- Page -->
+    <item>
+      <title>About</title>
+      <link>https://example.wordpress.com/about/</link>
+      <pubDate>Wed, 01 Feb 2017 00:00:00 +0000</pubDate>
+      <dc:creator>testauthor</dc:creator>
+      <content:encoded><![CDATA[<p>This is the about page. It should only appear with --include-pages.</p>]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_date>2017-02-01 00:00:00</wp:post_date>
+      <wp:post_date_gmt>2017-02-01 00:00:00</wp:post_date_gmt>
+      <wp:post_name>about</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+    </item>
+
+  </channel>
+</rss>
